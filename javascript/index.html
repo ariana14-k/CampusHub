@@ -25,13 +25,14 @@
 
         <select onchange="showSelection(this.value)">
             <option value="">Choose an event</option>
-            <option value="Workshops">Workshops</option>
-            <option value="Hackathons">Hackathons</option>
+            <option value="workshop">Workshop</option>
+            <option value="hackathon">Hackathon</option>
         </select>
 
-        <input type="text" onkeydown="console.log('A kew was pressed')">
+        <input type="text" onkeydown="console.log('A key was pressed')" >
 
-        <form onsubmit="submitForm()">
+
+        <form onsubmit="showFormMessage()">
             <input type="text" placeholder="your name">
             <button type="submit">Submit</button>
         </form>
