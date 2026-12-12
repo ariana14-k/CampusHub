@@ -1,40 +1,40 @@
-<!DOCTYPE html>
-<html lang="sq">
-<head>
-    <title>JavaScript</title>
-</head>
-<body>
+<!DOCTYPE html> 
+<html>
+    <head>
+        <title>Javascript</title>
+    </head>
 
-    <h1>Hyrje në JavaScript</h1>
-<p id="message">Old message</p>
-<button onclick="changeMessage()">Change message</button>
-<img id="eventImage" src="../images/logo.svg" width="300">
+    <body>
+        <h1>Hyrje ne Javascript!</h1>
 
-<button onclick="showMessage()">Click me</button>
+        <p 
+            onmouseover="this.style.color='blue'"
+            onmouseout="this.style.color='black'"
+        id="message" style="display: none;">Old message</p>
 
-<p onmouseover="this.style.color='red'"
-   onmouseout="this.style.color='black'">
-    Move your mouse over this text!
-</p>
+        <img id="eventImage" src="images/event1.jpg" width="300">
+
+        <button type="button" onclick="changeMessage()">Change message</button>
+
+        <select onchange="showSelection(this.value)">
+            <option value="">Choose an event</option>
+            <option value="workshop">Workshop</option>
+            <option value="hackathon">Hackathon</option>
+        </select>
+
+        <input type="text" onkeydown="console.log('A key was pressed')" >
 
 
-<select onchange="showSelection(this.value)">
-    <option value="">Choose an event</option>
-    <option value="Workshop">Workshop</option>
-    <option value="Career Day">Career Day</option>
-</select>
+        <form onsubmit="showFormMessage()">
+            <input type="text" placeholder="your name">
+            <button type="submit">Submit</button>
+        </form>
 
-<input type="text" onkeydown="console.log('A key was pressed!')">
+        <!-- <script>
+            console.log("Hello Javascript");
+        </script> -->
 
-<form onsubmit="showMessage()">
-    <input type="text" placeholder="Your name">
-    <button type="submit">Submit</button>
-</form>
-
-    <script>
-        console.log("Hello JavaScript!");
-    </script>
-    <script src="script.js"></script>
-
-</body>
+        <!-- <script src="script.js" defer></script> -->
+        <script src="script2.js" defer></script>
+    </body>
 </html>
